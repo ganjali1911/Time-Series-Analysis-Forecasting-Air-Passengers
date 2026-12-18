@@ -1,0 +1,12 @@
+Feature,Importance
+lag_2,0.0023649002
+rolling_std_3,0.0028900332
+lag_6,0.0038890203
+rolling_std_6,0.005070173
+month,0.005569665
+lag_3,0.005976398
+rolling_mean_6,0.03408093
+year,0.08521729
+lag_1,0.15521474
+rolling_mean_3,0.24500659
+lag_12,0.45472035

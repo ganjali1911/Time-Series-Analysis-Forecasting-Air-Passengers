@@ -1,0 +1,20 @@
+{
+  "start_date": "1949-01-01",
+  "end_date": "1960-12-01",
+  "missing_values": 0,
+  "stats": {
+    "count": 144,
+    "mean": 280.2986111111111,
+    "std": 119.9663169429432,
+    "min": 104.0,
+    "q25": 180.0,
+    "median": 265.5,
+    "q75": 360.5,
+    "max": 622.0,
+    "growth_ratio": 3.857142857142857
+  },
+  "peak_month": "Jul",
+  "peak_month_avg": 351.3333333333333,
+  "trough_month": "Nov",
+  "trough_month_avg": 232.83333333333334
+}

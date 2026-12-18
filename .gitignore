@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS-specific temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment & editor files
+.env
+.env.local
+.vscode/settings.json
+.idea/
+
+# Downloaded or temporary raw/processed data files
+# (Keep folder structure and README via .gitkeep)
+data/raw/*.csv
+data/processed/*.csv
+data/external/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+
+# Temporary logs
+*.log
